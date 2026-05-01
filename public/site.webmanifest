@@ -1,0 +1,14 @@
+{
+  "name": "AnimeVerse Daily",
+  "short_name": "AnimeVerse",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#7c3cff",
+  "background_color": "#070711",
+  "display": "standalone"
+}

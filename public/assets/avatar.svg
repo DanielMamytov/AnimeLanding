@@ -1,0 +1,18 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Anime creator avatar</title>
+  <desc id="desc">A stylized anime-inspired creator avatar.</desc>
+  <rect width="180" height="180" rx="90" fill="url(#paint0_radial)"/>
+  <path d="M44 120C54 151 126 151 137 120C146 94 126 67 91 67C56 67 36 94 44 120Z" fill="#FFD8C8"/>
+  <path d="M43 86C54 43 128 38 141 86C119 67 66 67 43 86Z" fill="#2B1D35"/>
+  <path d="M70 106C78 100 86 100 94 106" stroke="#070711" stroke-width="6" stroke-linecap="round"/>
+  <path d="M102 106C110 100 118 100 126 106" stroke="#070711" stroke-width="6" stroke-linecap="round"/>
+  <path d="M81 129C90 137 104 137 113 129" stroke="#070711" stroke-width="6" stroke-linecap="round"/>
+  <path d="M47 153C64 136 117 136 134 153" stroke="#20E3FF" stroke-width="16" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(66 32) rotate(57) scale(174)">
+      <stop stop-color="#FF3D8D"/>
+      <stop offset="0.55" stop-color="#7C3CFF"/>
+      <stop offset="1" stop-color="#09091A"/>
+    </radialGradient>
+  </defs>
+</svg>

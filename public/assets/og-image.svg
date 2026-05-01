@@ -1,0 +1,20 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#070711"/>
+  <circle cx="200" cy="120" r="260" fill="#7C3CFF" opacity="0.45"/>
+  <circle cx="1040" cy="120" r="260" fill="#FF3D8D" opacity="0.34"/>
+  <circle cx="720" cy="560" r="280" fill="#20E3FF" opacity="0.16"/>
+  <path d="M94 112H1110V520H94V112Z" fill="white" fill-opacity="0.06" stroke="white" stroke-opacity="0.16" stroke-width="4"/>
+  <text x="112" y="276" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="900" fill="white">AnimeVerse Daily</text>
+  <text x="116" y="354" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#C7C1D9">Anime reviews, rankings, lore &amp; season guides</text>
+  <rect x="116" y="406" width="276" height="64" rx="32" fill="url(#button)"/>
+  <text x="158" y="449" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900" fill="white">Subscribe Now</text>
+  <circle cx="945" cy="323" r="104" fill="#FFE66D"/>
+  <path d="M844 370C875 292 916 257 946 257C976 257 1017 292 1048 370C999 344 893 344 844 370Z" fill="#FF3D8D"/>
+  <path d="M883 399C918 433 974 433 1009 399" stroke="#070711" stroke-width="20" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="button" x1="116" y1="406" x2="392" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF3D8D"/>
+      <stop offset="1" stop-color="#7C3CFF"/>
+    </linearGradient>
+  </defs>
+</svg>

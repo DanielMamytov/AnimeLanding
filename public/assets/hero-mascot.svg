@@ -1,0 +1,32 @@
+<svg width="620" height="620" viewBox="0 0 620 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Original anime mascot</title>
+  <desc id="desc">A stylized original anime mascot floating with headphones and a glowing controller.</desc>
+  <circle cx="310" cy="310" r="254" fill="url(#bg)" opacity="0.86"/>
+  <path d="M177 403C218 496 407 496 444 403C460 363 444 306 414 278C369 235 247 235 207 278C177 310 159 362 177 403Z" fill="#171734" stroke="white" stroke-opacity="0.2" stroke-width="5"/>
+  <path d="M220 273C221 191 260 127 315 127C370 127 408 191 409 273C359 236 273 236 220 273Z" fill="#FFE66D"/>
+  <path d="M222 275C229 188 268 143 315 143C360 143 399 189 408 275C368 247 262 247 222 275Z" fill="#FF3D8D" opacity="0.82"/>
+  <path d="M222 273C209 291 201 315 201 342C201 411 251 462 314 462C377 462 427 411 427 342C427 315 419 291 406 273C360 247 268 247 222 273Z" fill="#FFD8C8"/>
+  <path d="M216 318C252 280 373 280 411 318C409 251 367 207 314 207C259 207 219 251 216 318Z" fill="#2B1D35"/>
+  <path d="M262 347C277 337 294 337 309 347" stroke="#0C0C1A" stroke-width="9" stroke-linecap="round"/>
+  <path d="M331 347C346 337 363 337 378 347" stroke="#0C0C1A" stroke-width="9" stroke-linecap="round"/>
+  <path d="M282 397C300 412 332 412 350 397" stroke="#0C0C1A" stroke-width="9" stroke-linecap="round"/>
+  <path d="M191 321C163 300 160 253 185 224C205 202 229 203 239 222" stroke="#20E3FF" stroke-width="20" stroke-linecap="round"/>
+  <path d="M439 321C467 300 470 253 445 224C425 202 401 203 391 222" stroke="#20E3FF" stroke-width="20" stroke-linecap="round"/>
+  <path d="M156 397L105 433C83 448 89 482 115 488L184 504C207 509 225 486 216 465L191 407C185 392 169 388 156 397Z" fill="#7C3CFF" stroke="white" stroke-opacity="0.18" stroke-width="5"/>
+  <path d="M464 397L515 433C537 448 531 482 505 488L436 504C413 509 395 486 404 465L429 407C435 392 451 388 464 397Z" fill="#7C3CFF" stroke="white" stroke-opacity="0.18" stroke-width="5"/>
+  <path d="M232 514C253 532 286 542 315 542C344 542 377 532 398 514" stroke="#20E3FF" stroke-width="22" stroke-linecap="round"/>
+  <rect x="241" y="475" width="148" height="68" rx="34" fill="#09091A" stroke="white" stroke-opacity="0.18" stroke-width="5"/>
+  <circle cx="285" cy="509" r="10" fill="#FF3D8D"/>
+  <circle cx="345" cy="509" r="10" fill="#20E3FF"/>
+  <path d="M314 494V524M299 509H329" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="98" cy="189" r="15" fill="#20E3FF" opacity="0.8"/>
+  <circle cx="504" cy="158" r="10" fill="#FFE66D" opacity="0.9"/>
+  <circle cx="494" cy="402" r="18" fill="#FF3D8D" opacity="0.75"/>
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(246 189) rotate(52.6) scale(401)">
+      <stop stop-color="#FF3D8D"/>
+      <stop offset="0.48" stop-color="#7C3CFF"/>
+      <stop offset="1" stop-color="#09091A"/>
+    </radialGradient>
+  </defs>
+</svg>
